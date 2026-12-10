@@ -1,0 +1,15 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+.vscode/
+.DS_Store
+Thumbs.db
+dataset/app_backup.py
+dataset/app.py
+dataset/Placement_Data_Full_Class.csv
+dataset/placement_cleaned.csv
+dataset/X_encoded.csv
+dataset/y_target.csv
