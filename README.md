@@ -70,3 +70,16 @@ Predictions are estimates based on historical training data. They are not guaran
 👩‍💻 Project
 
 SmartPlacify 2.0 – Machine Learning Project
+
+---
+
+## 📸 Project Screenshots
+
+### 🏠 Home Page
+![SmartPlacify Home](screenshots/home.png)
+
+### 🎯 Student Placement Prediction
+![Placement Prediction](screenshots/prediction.png)
+
+### 📊 Analytics Dashboard
+![Analytics Dashboard](screenshots/dashboard.png)
